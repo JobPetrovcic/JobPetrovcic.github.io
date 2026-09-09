@@ -1,3 +1,110 @@
-<html> 
-  <iframe src="visualize.html" height="80%" width="80%"></iframe>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Job Petrovčič</title>
+<meta name="description" content="Job Petrovčič — mathematics MSc student at the University of Ljubljana working on machine learning for formalised mathematics in Lean 4.">
+<style>
+  :root {
+    --bg: #ffffff; --fg: #1a1a1a; --muted: #5c6470; --accent: #004f90; --rule: #e3e6ea; --card: #f6f8fa;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0f1216; --fg: #e6e8eb; --muted: #9aa3ad; --accent: #6fb3ea; --rule: #262b33; --card: #171b21; }
+  }
+  * { box-sizing: border-box; }
+  html { color-scheme: light dark; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font: 16px/1.55 -apple-system, "Segoe UI", Roboto, "Source Sans 3", "Helvetica Neue", Arial, sans-serif;
+  }
+  main { max-width: 46rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  header h1 { font-size: 2rem; margin: 0 0 .25rem; letter-spacing: -.01em; }
+  header .tag { color: var(--muted); margin: 0 0 .9rem; }
+  nav.links { display: flex; flex-wrap: wrap; gap: .4rem .9rem; font-size: .95rem; }
+  nav.links a.cv { background: var(--accent); color: #fff; padding: .2rem .7rem; border-radius: 4px; }
+  nav.links a.cv:hover { text-decoration: none; opacity: .9; }
+  h2 {
+    font-size: 1.15rem; color: var(--accent); margin: 2.2rem 0 .7rem;
+    padding-bottom: .3rem; border-bottom: 1px solid var(--rule);
+  }
+  p { margin: 0 0 .8rem; }
+  ul { margin: 0; padding-left: 1.15rem; }
+  li { margin: 0 0 .45rem; }
+  li .meta { color: var(--muted); }
+  .compact li { margin-bottom: .25rem; }
+  .venue { font-style: italic; }
+  footer { margin-top: 3rem; color: var(--muted); font-size: .85rem; }
+</style>
+</head>
+<body>
+<main>
+
+<header>
+  <h1>Job Petrovčič</h1>
+  <p class="tag">MSc Mathematics, University of Ljubljana &middot; Ljubljana, Slovenia</p>
+  <nav class="links">
+    <a class="cv" href="cv.pdf">CV (PDF)</a>
+    <a href="mailto:job1.petrovcic@gmail.com">Email</a>
+    <a href="https://github.com/JobPetrovcic">GitHub</a>
+    <a href="https://arxiv.org/abs/2510.23637">arXiv</a>
+    <a href="https://www.linkedin.com/in/job-petrov%C4%8Di%C4%8D-9421a9306/">LinkedIn</a>
+  </nav>
+</header>
+
+<h2>About</h2>
+<p>I work at the intersection of machine learning and formalised mathematics: graph neural networks for premise selection in Lean&nbsp;4, and a from-scratch Python reimplementation of the Lean kernel as a reinforcement learning environment. IMO bronze medallist, two-time IMC First Prize.</p>
+<p>MSc Mathematics at the University of Ljubljana (GPA 10/10); BSc 2023 (GPA 9.87/10, Prešeren's Prize). Erasmus semester at TU Munich, 2026.</p>
+
+<h2>Publications</h2>
+<ul>
+  <li>
+    <strong>Combining Textual and Structural Information for Premise Selection in Lean</strong><br>
+    J. Petrovčič, D. E. Narváez, L. Todorovski &middot; <span class="venue">5th MATH-AI Workshop, NeurIPS 2025</span><br>
+    <span class="meta"><a href="https://arxiv.org/abs/2510.23637">arXiv:2510.23637</a></span>
+  </li>
+  <li>
+    <strong>Kernel-level expression generator</strong><br>
+    J. Petrovčič, S. Mežnar, L. Todorovski &middot; <span class="venue">EuroProofNet WG5 Workshop, Edinburgh, April 2025</span><br>
+    <span class="meta"><a href="https://europroofnet.github.io/_pages/WG5/Edinburgh25/abstracts/9.pdf">paper</a> &middot; <a href="https://easychair.org/smart-slide/slide/jVvk">slides</a></span>
+  </li>
+  <li>
+    <strong>Sequential DAG Generation</strong><br>
+    J. Petrovčič, S. Mežnar, L. Todorovski &middot; <span class="venue">17th Jožef Stefan IPS Students' Conference, 2025</span><br>
+    <span class="meta"><a href="http://web.archive.org/web/20251111073320/http://ipssc.mps.si/auxiliary_material/IPSSC25%20BoA.pdf">book of abstracts</a></span>
+  </li>
+</ul>
+
+<h2>Projects</h2>
+<ul>
+  <li><a href="https://jobpetrovcic.github.io/ArtinWedderburn/">Artin–Wedderburn in Lean 4</a> — formalisation of the theorem with Matevž Miščič and Maša Žaucer; blueprint, docs and <a href="https://github.com/JobPetrovcic/ArtinWedderburn">code</a>. <span class="meta">Noted by <a href="https://mathstodon.xyz/@andrejbauer/114693697770339338">Andrej Bauer</a>.</span></li>
+  <li><a href="https://github.com/JobPetrovcic/LeanPy">LeanPy</a> — the Lean 4 kernel reimplemented in Python, and an <a href="https://github.com/JobPetrovcic/LeanKernelRLEnvironment">RL environment</a> built on it.</li>
+  <li><a href="https://github.com/JobPetrovcic/GNNReProver">GNNReProver</a> — graph neural networks for premise selection inside the LeanDojo/ReProver pipeline.</li>
+  <li><a href="https://unimath.github.io/agda-unimath/VISUALIZATION.html">agda-unimath Library Explorer</a> — visualisation tool for the Agda-Unimath library.</li>
+</ul>
+
+<h2>Talks</h2>
+<ul class="compact">
+  <li>Slovenian Network Analysis Researchers' Meeting, Ljubljana — <span class="meta">January 2026</span></li>
+  <li>IPSSC Students' Conference, Kamnik — <span class="meta">May 2025</span></li>
+  <li><a href="https://europroofnet.github.io/wg5-edinburgh25/">EuroProofNet WG5: Theorem Proving and Machine Learning in the Age of LLMs</a>, Edinburgh — <span class="meta">April 2025</span></li>
+  <li><a href="https://www.fmf.uni-lj.si/sl/obvestila/dogodek/1937/job-petrovcic-kernel-level-expression-generator/">Seminar for Foundations of Mathematics and Theoretical CS</a>, Ljubljana — <span class="meta">April 2025</span></li>
+</ul>
+
+<h2>Awards</h2>
+<ul class="compact">
+  <li><a href="https://www.imo-official.org/results/team/year/2020/country/SVN/">International Mathematical Olympiad 2020</a> — bronze medal</li>
+  <li>International Mathematics Competition for University Students — First Prize, <a href="https://www.imc-math.org.uk/?act=results&amp;by=sum&amp;year=2023">2023</a> and <a href="https://www.imc-math.org.uk/?act=results&amp;by=sum&amp;year=2024">2024</a></li>
+  <li><a href="https://www.simonmarais.org/west-division1.html">Simon Marais Mathematics Competition 2024</a> — 4th of 55 pairs</li>
+  <li>Slovenian University Programming Marathon — champion <a href="https://tekmovanja.acm.si/?q=node/658">2021</a>, <a href="https://tekmovanja.acm.si/?q=node/711">2022</a>, 2023; runner-up 2024</li>
+  <li><a href="https://eupho.ee/wp-content/uploads/2020/07/EuPhO-2020-results.pdf">European Physics Olympiad 2020</a> — bronze medal</li>
+  <li><a href="https://www.dmfa.si/odrustvu/NovicaPrikaz.aspx?itemid=925">DMFA Scholarship</a> 2025/26 &middot; <a href="https://www.srips-rs.si/en/scholarships/zois-scholarships">Zois Scholarship</a> 2016–2026</li>
+</ul>
+
+<footer>Last updated September 2026.</footer>
+
+</main>
+</body>
 </html>
