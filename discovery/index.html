@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="sl">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kognitivno odkrivanje</title>
+<title>Cognitive discovery</title>
 <meta name="description" content="Stohastične metode strojnega učenja za odkrivanje znanstvenih zakonitosti · Stochastic machine learning methods for the discovery of scientific laws">
 <style>
   :root {
@@ -59,8 +59,8 @@
   <div class="top">
     <a href="../"><span data-lang="sl">← Job Petrovčič</span><span data-lang="en">← Job Petrovčič</span></a>
     <div class="lang" role="group" aria-label="Jezik / Language">
-      <button type="button" data-set="sl" aria-pressed="true">SL</button>
-      <button type="button" data-set="en" aria-pressed="false">EN</button>
+      <button type="button" data-set="sl" aria-pressed="false">SL</button>
+      <button type="button" data-set="en" aria-pressed="true">EN</button>
     </div>
   </div>
 
@@ -140,7 +140,7 @@
   };
   const stored = (() => { try { return localStorage.getItem('lang'); } catch { return null; } })();
   const fromHash = location.hash.slice(1);
-  apply(['sl', 'en'].includes(fromHash) ? fromHash : stored === 'en' ? 'en' : 'sl');
+  apply(['sl', 'en'].includes(fromHash) ? fromHash : stored === 'sl' ? 'sl' : 'en');
   document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click', () => {
     apply(b.dataset.set);
     try { localStorage.setItem('lang', b.dataset.set); } catch {}
